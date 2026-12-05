@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://arabati-phase-6-deployment-of-the-final.onrender.com/api/:path*"
+    }
+  ]
+}
